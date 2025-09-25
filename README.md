@@ -24,7 +24,7 @@ Le\[Dm7]tra \[G7]do \[Cmaj7]verso
 2. **Baixe os arquivos necessários:** [AQUI](#)
    - `manifest.json`
    - `main.js`
-  - `styles.css`
+   - `styles.css`
 1. **Estrutura final da pasta:**
    ```
    .obsidian/plugins/songs/
