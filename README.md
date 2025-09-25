@@ -21,11 +21,11 @@ Le\[Dm7]tra \[G7]do \[Cmaj7]verso
    ```
    [Sua Vault]/.obsidian/plugins/songs/
    ```
-2. **Baixe os arquivos necessários:** [AQUI](#)
-   - `manifest.json`
-   - `main.js`
-   - `styles.css`
-1. **Estrutura final da pasta:**
+2. **Baixe os arquivos necessários:**
+   - [`manifest.json`](https://github.com/samuelsantanaoficial/obsidian-songs/raw/main/manifest.json?download=1)
+   - [`main.js`](https://github.com/samuelsantanaoficial/obsidian-songs/raw/main/main.js?download=1)
+   - [`styles.css`](https://github.com/samuelsantanaoficial/obsidian-songs/raw/main/styles.css?download=1)
+3. **Estrutura final da pasta:**
    ```
    .obsidian/plugins/songs/
    ├── manifest.json
