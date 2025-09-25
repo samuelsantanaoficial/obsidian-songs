@@ -1,0 +1,62 @@
+.songs-container {
+    line-height: 1.6;
+    border-left: 3px solid var(--accent-color);
+    border-radius: 4px;
+    font-family: inherit;
+    white-space: pre-wrap;
+}
+
+.song-line-inline {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    margin-bottom: 0.5em;
+}
+
+.song-chord-container {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    white-space: pre;
+}
+
+.song-title {
+    font-size: 1.4em;
+    font-weight: bold;
+	color: var(--text-accent);
+    margin-bottom: 0.3em;
+}
+
+.song-author {
+    font-size: 1em;
+    font-style: italic;
+    color: var(--text-muted);
+}
+
+.song-chord-above {
+    position: relative;
+    color: var(--accent-color);
+    font-weight: bold;
+    line-height: 1;
+    margin-bottom: -5px;
+}
+
+.song-text-below {
+    display: inline-block;
+}
+
+.song-section.verse {
+    margin: 1.8em 0 1.8em 0;
+}
+
+.song-section.chorus {
+    margin: 1.8em 0 1.8em 0;
+    border-left: 3px solid var(--text-accent);
+    padding-left: 1.0em;
+}
+
+.highlighted-chord {
+    color: var(--text-accent);
+    font-weight: bold;
+}

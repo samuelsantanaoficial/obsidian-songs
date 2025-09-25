@@ -1,0 +1,11 @@
+{
+	"id": "songs",
+	"name": "songs",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Converte acordes de markdow usando a sintaxe simplificada do pacote songs para LaTeX",
+	"author": "Samuel Santana da Purificação",
+	"authorUrl": "",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}
